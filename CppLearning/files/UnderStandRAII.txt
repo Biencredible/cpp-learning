@@ -1,0 +1,1 @@
+Verstehen, warum Ressourcen an die Lebensdauer eines Objekts gebunden werden.

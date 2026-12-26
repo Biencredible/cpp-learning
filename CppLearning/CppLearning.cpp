@@ -2,10 +2,29 @@
 //
 
 #include <iostream>
+#include "IO/File/FileHandler.h"
+#include <filesystem>
+
+//int main()
+//{
+//    std::cout << "Hello World!\n";
+//}
 
 int main()
 {
-    std::cout << "Hello World!\n";
+	std::cout << "Aktueller Pfad: " << std::filesystem::current_path() << '\n';
+
+	std::filesystem::create_directories("files");
+	std::ofstream file("files/UnderStandRAII.txt");
+	if (!file.is_open()) {
+		std::cerr << "Could not create\n";
+		return 1;
+	}
+	file.close();
+
+	FileHandler fileHandler("files/UnderStandRAII.txt");
+
+	fileHandler.write("Verstehen, warum Ressourcen an die Lebensdauer eines Objekts gebunden werden.");
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
