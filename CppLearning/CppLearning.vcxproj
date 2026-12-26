@@ -140,6 +140,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="CppLearning.cpp" />
+    <ClCompile Include="IO\File\FileHandler.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="IO\File\FileHandler.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

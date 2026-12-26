@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="CppLearning.vcxproj" />
+  <Project Path="CppLearning.vcxproj" Id="0744ef8f-f479-43a9-83e5-c68e0744a10e" />
 </Solution>
