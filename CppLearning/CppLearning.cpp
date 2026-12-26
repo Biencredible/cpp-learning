@@ -22,9 +22,17 @@ int main()
 	}
 	file.close();
 
-	FileHandler fileHandler("files/UnderStandRAII.txt");
+	try{
+		FileHandler fileHandler("files/UnderStandRAII.txt");
 
-	fileHandler.write("Verstehen, warum Ressourcen an die Lebensdauer eines Objekts gebunden werden.");
+		fileHandler.write("Verstehen, warum Ressourcen an die Lebensdauer eines Objekts gebunden werden.");
+		throw std::runtime_error("Test exception");
+	}
+
+	catch(const std::runtime_error& e)
+	{
+		std::cerr << "Fehler abgefangen: " << e.what() << std::endl;
+	}
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
