@@ -10,7 +10,7 @@ public:
 	FileHandlerClassic(std::string filePath);
 	~FileHandlerClassic();
 
-	//void write(const std::string& text);
+	bool write(const std::string& text);
 
 private:
 

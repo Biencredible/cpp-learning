@@ -52,7 +52,8 @@ int main()
 	try {
 		FileHandlerClassic fileHandler("files/UnderStandRAII.txt");
 
-		//fileHandler.write("Verstehen, warum Ressourcen an die Lebensdauer eines Objekts gebunden werden.");
+		bool success = fileHandler.write("Verstehen, warum Ressourcen an die Lebensdauer eines Objekts gebunden werden.");
+		if(!success) throw std::runtime_error("Could not write.");
 		throw std::runtime_error("Test exception");
 	}
 

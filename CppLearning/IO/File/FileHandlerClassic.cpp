@@ -28,6 +28,12 @@ FileHandlerClassic::~FileHandlerClassic()
 	}
 }
 
+bool FileHandlerClassic::write(const std::string& text)
+{
+	DWORD bytesWritten = 0;
+	return WriteFile(fileHandle_, text.data(), static_cast<DWORD>(text.size()), &bytesWritten, nullptr);
+}
+
 bool FileHandlerClassic::isOpen()
 {
 	return (fileHandle_ != INVALID_HANDLE_VALUE);
