@@ -21,9 +21,15 @@
     <ClCompile Include="IO\File\FileHandler.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="IO\File\FileHandlerClassic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="IO\File\FileHandler.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IO\File\FileHandlerClassic.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

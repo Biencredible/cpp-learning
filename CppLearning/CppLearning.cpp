@@ -3,6 +3,7 @@
 
 #include <iostream>
 #include "IO/File/FileHandler.h"
+#include "IO/File/FileHandlerClassic.h"
 #include <filesystem>
 
 //int main()

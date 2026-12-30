@@ -141,9 +141,11 @@
   <ItemGroup>
     <ClCompile Include="CppLearning.cpp" />
     <ClCompile Include="IO\File\FileHandler.cpp" />
+    <ClCompile Include="IO\File\FileHandlerClassic.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="IO\File\FileHandler.h" />
+    <ClInclude Include="IO\File\FileHandlerClassic.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
