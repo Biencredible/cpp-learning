@@ -2,6 +2,7 @@
 //
 
 #include <iostream>
+#include <fstream>
 #include "IO/File/FileHandler.h"
 #include "IO/File/FileHandlerClassic.h"
 #include <filesystem>
@@ -9,6 +10,31 @@
 //int main()
 //{
 //    std::cout << "Hello World!\n";
+//}
+
+//int main()
+//{
+//	std::cout << "Aktueller Pfad: " << std::filesystem::current_path() << '\n';
+//
+//	std::filesystem::create_directories("files");
+//	std::ofstream file("files/UnderStandRAII.txt");
+//	if (!file.is_open()) {
+//		std::cerr << "Could not create\n";
+//		return 1;
+//	}
+//	file.close();
+//
+//	try{
+//		FileHandler fileHandler("files/UnderStandRAII.txt");
+//
+//		fileHandler.write("Verstehen, warum Ressourcen an die Lebensdauer eines Objekts gebunden werden.");
+//		throw std::runtime_error("Test exception");
+//	}
+//
+//	catch(const std::runtime_error& e)
+//	{
+//		std::cerr << "Fehler abgefangen: " << e.what() << std::endl;
+//	}
 //}
 
 int main()
@@ -23,14 +49,14 @@ int main()
 	}
 	file.close();
 
-	try{
-		FileHandler fileHandler("files/UnderStandRAII.txt");
+	try {
+		FileHandlerClassic fileHandler("files/UnderStandRAII.txt");
 
-		fileHandler.write("Verstehen, warum Ressourcen an die Lebensdauer eines Objekts gebunden werden.");
+		//fileHandler.write("Verstehen, warum Ressourcen an die Lebensdauer eines Objekts gebunden werden.");
 		throw std::runtime_error("Test exception");
 	}
 
-	catch(const std::runtime_error& e)
+	catch (const std::runtime_error& e)
 	{
 		std::cerr << "Fehler abgefangen: " << e.what() << std::endl;
 	}
